@@ -11,8 +11,8 @@ import java.util.List;
 public class DatabaseManager {
     // Database connection details - UPDATE THESE WITH YOUR MYSQL CREDENTIALS
     private static final String URL = "jdbc:mysql://localhost:3306/personal_diary";
-    private static final String USER = "root"; // Change to your MySQL username
-    private static final String PASSWORD = "qwert9003594227Q!"; // Change to your MySQL password
+    private static final String USER = "USERNAME"; // Change to your MySQL username
+    private static final String PASSWORD = "PASSWORD"; // Change to your MySQL password
     
     private Connection connection;
     
